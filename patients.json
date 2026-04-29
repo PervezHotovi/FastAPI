@@ -1,0 +1,40 @@
+{
+    "patients": [
+      {
+        "id": 1,
+        "name": "Ali Khan",
+        "age": 30,
+        "gender": "Male",
+        "disease": "Flu",
+        "admitted": true,
+        "contact": {
+          "phone": "03001234567",
+          "email": "ali@example.com"
+        }
+      },
+      {
+        "id": 2,
+        "name": "Sara Ahmed",
+        "age": 25,
+        "gender": "Female",
+        "disease": "Diabetes",
+        "admitted": false,
+        "contact": {
+          "phone": "03111234567",
+          "email": "sara@example.com"
+        }
+      },
+      {
+        "id": 3,
+        "name": "Usman Ali",
+        "age": 40,
+        "gender": "Male",
+        "disease": "Hypertension",
+        "admitted": true,
+        "contact": {
+          "phone": "03221234567",
+          "email": "usman@example.com"
+        }
+      }
+    ]
+  }
