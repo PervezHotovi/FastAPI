@@ -1,7 +1,7 @@
-{
-    "patients": [
+
+  {"p001":
+  
       {
-        "id": 1,
         "name": "Ali Khan",
         "age": 30,
         "gender": "Male",
@@ -12,8 +12,8 @@
           "email": "ali@example.com"
         }
       },
+      "p002":
       {
-        "id": 2,
         "name": "Sara Ahmed",
         "age": 25,
         "gender": "Female",
@@ -23,18 +23,6 @@
           "phone": "03111234567",
           "email": "sara@example.com"
         }
-      },
-      {
-        "id": 3,
-        "name": "Usman Ali",
-        "age": 40,
-        "gender": "Male",
-        "disease": "Hypertension",
-        "admitted": true,
-        "contact": {
-          "phone": "03221234567",
-          "email": "usman@example.com"
-        }
       }
-    ]
-  }
+    }
+      
